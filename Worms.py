@@ -260,7 +260,7 @@ def worms_processar(nome):
 # INTERFACE DA PÁGINA
 # ============================================================
 
-st.title("Consulta taxonômica – WoRMS")
+st.title("Consulta taxonômica")
 
 st.write(
     "Insira os nomes científicos para recuperar "
